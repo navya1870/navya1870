@@ -67,13 +67,10 @@ Here are some ideas to get you started:
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/navya-jain-aa83a6413/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://x.com/navya1870">
     <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
-  <a href="mailto:navyajain1870@gmail.com">
+  <a href="mailto:navyawork1807@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-D94A38?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
